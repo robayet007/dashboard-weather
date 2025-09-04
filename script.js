@@ -12,6 +12,8 @@ const searchCitySection = document.querySelector('.search-city-img')
 const currentSummaryImg = document.querySelector('.current-weather-img')
 const forecastWeather = document.querySelector('.forecast-weather')
 const toggleBtn = document.querySelector('#toggle')
+const todayDate = document.querySelector('.todayDate')
+const today = document.querySelector('.today')
 
 searchBtn.addEventListener('click',()=>{
     if(input.value.trim() != ''){
@@ -81,6 +83,8 @@ async function getWeatherData(city){
    await getForeCastData(city)
 }   
 
+//  const headerDate = new Date()
+
 
 async function getForeCastData(city) {
    const forecastData = await getDataFetch('forecast', city)
@@ -111,7 +115,7 @@ function updateItem(dataforecast){
       month: 'short'
      }
 
-    const foreCastDate = dateTaken.toLocaleDateString('en-us' , dateOption)
+  const foreCastDate = dateTaken.toLocaleDateString('en-us' , dateOption)
   const updateforeCastItem = `
                <div class="next-weather">
                   <p class="day">${foreCastDate}</p>
@@ -121,6 +125,10 @@ function updateItem(dataforecast){
   `
 
   forecastWeather.insertAdjacentHTML('beforeend', updateforeCastItem)
+
+
+ const currentDayMonth = new Date().toDateString().split('').join('')
+ todayDate.innerText = currentDayMonth
 }
 
 
@@ -155,3 +163,8 @@ toggleBtn.addEventListener('click', ()=>{
     container.classList.remove('toggle-light')
    }
 })
+
+
+// testing
+
+
