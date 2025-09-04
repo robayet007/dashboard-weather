@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather-dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- font awesome -->
+     <link rel="stylesheet" 
+     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+     integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" 
+     crossorigin="anonymous" 
+     referrerpolicy="no-referrer" />
+</head>
+<body>
+    <!-- main container -->
+     <div class="main-container">
+        <div class="container">
+            <!-- asidebar -->
+             <div class="aside">
+
+                <div class="search-city">
+                    <input type="text" class="input-city" placeholder="Search City">
+                    <i id="search-icon" class="fa-solid fa-magnifying-glass"></i>
+                </div>
+
+               <div class="current-location">
+                  <div class="location">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p class="cityName"></p>
+                  </div>
+
+                  <div class="current-date">
+                    <!-- <p class="date">wed,sep 3</p> -->
+                  </div>
+               </div>
+
+               <div class="current-weather">
+
+                <div class="humidity-img">
+                  <img class="current-weather-img" src="./weather/" alt="">
+                  <!-- <p class="humidityParcentage">88%</p> -->
+                </div>
+
+                <div class="current-weather-condition">
+                   <p class="current-temp"></p>
+                   <p class="condition"></p>
+                </div>
+
+               </div>
+
+               <div class="weather-situation">
+
+                <div class="search-city-img">
+                  <img class="search-img" src="./message/search-city.png" alt="">
+                  <h2>Search City</h2>
+                  <p>find out the weather condition of<br>the city</p>
+                </div>
+
+                <div class="found hide">
+                  <img class="found-img" src="./message/found.png" alt="">
+                  <h2>Search City</h2>
+                  <p>find out the weather condition ofthe city</p>
+
+                </div>
+
+                <div class="not-found-section hide">
+                  <img class="not-found" src="./message/not-found.png" alt="">
+                  <h2>Search City</h2>
+                  <p>find out the weather condition of<br>the city</p>
+                </div>
+
+               </div>
+
+               <div class="display">
+                <button>Get Started </button>
+               </div>
+             </div>
+            <!-- asidebar end -->
+             <div class="mid-container">
+              <header>
+                <div class="header-date">
+                  <h1>May 2025</h1>
+                  <p>wed,sep 19</p>
+                </div>
+
+                <div class="avater">
+                    <div  class="toggle-container">
+                     <input type="checkbox" id="switch">
+                      <label id="toggle" for="switch" class="toggle">
+                     <div class="circle"></div>
+                     </label>
+                  </div>
+                  <div class="avater-img"></div>
+                </div>
+              </header>
+
+  
+              <div class="forecast-graph-container">
+                <div class="forecast-weather">
+               
+                </div>
+
+
+              </div>
+
+              <!--  -->
+              <div class="humidity-wind">
+
+                <div class="humidity-container">
+
+                   <i class="fa-solid fa-droplet"></i>
+                  <div class="humidity-info">
+                    <h2>Humidity</h2>
+                    <p class="humidityParcentage"></p>
+                  </div>
+                </div>
+
+                <div class="wind-container">
+                   <i class="fa-solid fa-wind"></i>
+                   <div class="wind">
+                    <h2>Wind speed</h2>
+                    <p class="wind-speed"></p>
+                   </div>
+                </div>
+
+                <div class="summary">
+
+                </div>
+              </div>
+             </div>
+        </div>
+     </div>
+    <!-- main container end-->
+    <script src="script.js"></script>
+</body>
+</html>
